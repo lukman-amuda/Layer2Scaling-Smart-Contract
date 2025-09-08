@@ -1,0 +1,11 @@
+[project]
+name = "scaling"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.layer2]
+path = "contracts/layer2.clar"
+depends_on = []
